@@ -1,0 +1,3698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ReadySet1600 — Premium SAT Tutoring</title>
+  <meta name="description" content="ReadySet1600 offers personalized SAT tutoring for high school students. 1-on-1 sessions, diagnostic testing, score improvement strategies, and digital SAT prep." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ============================================================
+       CSS CUSTOM PROPERTIES — Edit these to restyle the entire site
+    ============================================================ */
+    :root {
+      --navy:        #0B1728;
+      --navy-mid:    #162236;
+      --navy-light:  #1E3250;
+      --blue:        #2563EB;
+      --blue-light:  #3B82F6;
+      --blue-pale:   #EFF6FF;
+      --green:       #10B981;
+      --green-pale:  #ECFDF5;
+      --amber:       #F59E0B;
+      --amber-pale:  #FFFBEB;
+      --white:       #FFFFFF;
+      --off-white:   #F8FAFC;
+      --slate-100:   #F1F5F9;
+      --slate-200:   #E2E8F0;
+      --slate-400:   #94A3B8;
+      --slate-600:   #475569;
+      --slate-700:   #334155;
+      --slate-800:   #1E293B;
+      --text-primary:   #0F172A;
+      --text-secondary: #475569;
+      --text-muted:     #94A3B8;
+
+      --font-display: 'Syne', sans-serif;
+      --font-body:    'Outfit', sans-serif;
+
+      --radius-sm:  6px;
+      --radius-md:  12px;
+      --radius-lg:  20px;
+      --radius-xl:  28px;
+
+      --shadow-sm:  0 1px 3px rgba(0,0,0,.08), 0 1px 2px rgba(0,0,0,.06);
+      --shadow-md:  0 4px 16px rgba(0,0,0,.10), 0 2px 6px rgba(0,0,0,.08);
+      --shadow-lg:  0 12px 40px rgba(0,0,0,.14), 0 4px 12px rgba(0,0,0,.08);
+      --shadow-blue: 0 8px 30px rgba(37,99,235,.25);
+
+      --transition: 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    /* ============================================================
+       RESET & BASE
+    ============================================================ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--text-primary);
+      background: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    img { max-width: 100%; display: block; }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    ul { list-style: none; }
+
+    /* ============================================================
+       UTILITY CLASSES
+    ============================================================ */
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .section-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-body);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--blue);
+      background: var(--blue-pale);
+      border: 1px solid rgba(37,99,235,.15);
+      border-radius: 100px;
+      padding: 5px 14px;
+      margin-bottom: 20px;
+    }
+
+    .section-tag .dot {
+      width: 6px; height: 6px;
+      background: var(--blue);
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .section-heading {
+      font-family: var(--font-display);
+      font-size: clamp(30px, 4vw, 46px);
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--text-primary);
+      margin-bottom: 16px;
+    }
+
+    .section-heading em {
+      font-style: normal;
+      color: var(--blue);
+    }
+
+    .section-sub {
+      font-size: 17px;
+      color: var(--text-secondary);
+      max-width: 600px;
+      line-height: 1.7;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .section-header .section-sub {
+      margin: 0 auto;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 15px;
+      border-radius: var(--radius-md);
+      padding: 13px 26px;
+      cursor: pointer;
+      border: none;
+      transition: var(--transition);
+      white-space: nowrap;
+      text-decoration: none;
+    }
+
+    .btn-primary {
+      background: var(--blue);
+      color: var(--white);
+      box-shadow: var(--shadow-blue);
+    }
+
+    .btn-primary:hover {
+      background: #1D4ED8;
+      transform: translateY(-2px);
+      box-shadow: 0 12px 36px rgba(37,99,235,.35);
+    }
+
+    .btn-secondary {
+      background: var(--white);
+      color: var(--text-primary);
+      border: 1.5px solid var(--slate-200);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-secondary:hover {
+      background: var(--slate-100);
+      border-color: var(--slate-400);
+      transform: translateY(-2px);
+    }
+
+    .btn-white {
+      background: var(--white);
+      color: var(--navy);
+      font-weight: 700;
+    }
+
+    .btn-white:hover {
+      background: var(--slate-100);
+      transform: translateY(-2px);
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--white);
+      border: 1.5px solid rgba(255,255,255,.35);
+    }
+
+    .btn-ghost:hover {
+      background: rgba(255,255,255,.12);
+      border-color: rgba(255,255,255,.6);
+    }
+
+    .btn-lg {
+      font-size: 16px;
+      padding: 16px 32px;
+    }
+
+    /* ============================================================
+       NAVIGATION
+    ============================================================ */
+    #navbar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      background: rgba(11, 23, 40, 0.96);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(255,255,255,.08);
+      transition: var(--transition);
+    }
+
+    #navbar.scrolled {
+      box-shadow: 0 4px 24px rgba(0,0,0,.3);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 66px;
+    }
+
+    /* Logo */
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+
+    .logo-badge {
+      width: 36px; height: 36px;
+      background: var(--blue);
+      border-radius: 9px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 800;
+      color: white;
+      letter-spacing: -.5px;
+      flex-shrink: 0;
+    }
+
+    .logo-text {
+      font-family: var(--font-display);
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--white);
+      letter-spacing: -.3px;
+    }
+
+    .logo-text span {
+      color: var(--blue-light);
+    }
+
+    /* Nav links */
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .nav-links a {
+      font-size: 14px;
+      font-weight: 500;
+      color: rgba(255,255,255,.7);
+      padding: 7px 13px;
+      border-radius: var(--radius-sm);
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover {
+      color: var(--white);
+      background: rgba(255,255,255,.08);
+    }
+
+    /* Timer widget in nav */
+    .nav-timer {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      color: rgba(255,255,255,.55);
+      font-family: var(--font-body);
+      letter-spacing: .02em;
+      margin-right: 8px;
+    }
+
+    .nav-timer .timer-icon {
+      width: 16px; height: 16px;
+      opacity: .7;
+    }
+
+    .nav-cta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* Hamburger */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 8px;
+      border: none;
+      background: transparent;
+    }
+
+    .hamburger span {
+      display: block;
+      width: 22px;
+      height: 2px;
+      background: var(--white);
+      border-radius: 2px;
+      transition: var(--transition);
+    }
+
+    .hamburger.open span:nth-child(1) { transform: rotate(45deg) translate(4px, 5px); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: rotate(-45deg) translate(4px, -5px); }
+
+    /* Mobile menu */
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: 66px; left: 0; right: 0;
+      background: var(--navy);
+      border-bottom: 1px solid rgba(255,255,255,.08);
+      padding: 20px 24px 28px;
+      z-index: 999;
+      flex-direction: column;
+      gap: 4px;
+      box-shadow: 0 12px 40px rgba(0,0,0,.4);
+    }
+
+    .mobile-menu.open { display: flex; }
+
+    .mobile-menu a {
+      font-size: 15px;
+      font-weight: 500;
+      color: rgba(255,255,255,.8);
+      padding: 11px 14px;
+      border-radius: var(--radius-sm);
+      transition: var(--transition);
+    }
+
+    .mobile-menu a:hover {
+      background: rgba(255,255,255,.07);
+      color: var(--white);
+    }
+
+    .mobile-menu .mobile-cta {
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255,255,255,.1);
+    }
+
+    .mobile-menu .btn {
+      width: 100%;
+      justify-content: center;
+    }
+
+    /* ============================================================
+       HERO SECTION
+    ============================================================ */
+    #hero {
+      background: var(--navy);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 100px 0 80px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Background decorative grid */
+    .hero-grid-bg {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(37,99,235,.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(37,99,235,.06) 1px, transparent 1px);
+      background-size: 48px 48px;
+      pointer-events: none;
+    }
+
+    .hero-grid-bg::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(37,99,235,.15) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-left {}
+
+    /* Section label (exam-style) */
+    .hero-module-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(255,255,255,.07);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 100px;
+      padding: 6px 16px 6px 8px;
+      margin-bottom: 32px;
+    }
+
+    .module-badge {
+      background: var(--blue);
+      color: white;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 100px;
+    }
+
+    .module-label-text {
+      font-size: 13px;
+      font-weight: 500;
+      color: rgba(255,255,255,.75);
+      letter-spacing: .02em;
+    }
+
+    .hero-heading {
+      font-family: var(--font-display);
+      font-size: clamp(38px, 5.5vw, 68px);
+      font-weight: 800;
+      line-height: 1.07;
+      color: var(--white);
+      margin-bottom: 22px;
+      letter-spacing: -.02em;
+    }
+
+    .hero-heading .accent { color: var(--blue-light); }
+    .hero-heading .score { color: var(--green); }
+
+    .hero-sub {
+      font-size: 17px;
+      color: rgba(255,255,255,.65);
+      line-height: 1.75;
+      max-width: 480px;
+      margin-bottom: 40px;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 48px;
+    }
+
+    .hero-trust {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: rgba(255,255,255,.5);
+      font-weight: 500;
+    }
+
+    .trust-item .check {
+      width: 18px; height: 18px;
+      background: rgba(16,185,129,.2);
+      border: 1px solid rgba(16,185,129,.4);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .trust-item .check svg { width: 9px; height: 9px; }
+
+    /* ---- HERO RIGHT: Interactive Question Panel ---- */
+    .hero-right {}
+
+    .question-panel {
+      background: var(--navy-light);
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      box-shadow: 0 24px 80px rgba(0,0,0,.4), 0 0 0 1px rgba(255,255,255,.05);
+    }
+
+    /* Question panel top bar */
+    .panel-topbar {
+      background: rgba(255,255,255,.05);
+      border-bottom: 1px solid rgba(255,255,255,.08);
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .panel-section-info {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .panel-section-dot {
+      width: 8px; height: 8px;
+      background: var(--green);
+      border-radius: 50%;
+      box-shadow: 0 0 8px var(--green);
+      animation: pulse-dot 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse-dot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: .4; }
+    }
+
+    .panel-section-name {
+      font-size: 12px;
+      font-weight: 600;
+      color: rgba(255,255,255,.7);
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+
+    .panel-timer {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 14px;
+      font-weight: 600;
+      color: rgba(255,255,255,.55);
+      font-family: var(--font-body);
+      letter-spacing: .06em;
+    }
+
+    .panel-timer svg { opacity: .6; }
+
+    .panel-progress-bar {
+      height: 3px;
+      background: rgba(255,255,255,.08);
+    }
+
+    .panel-progress-fill {
+      height: 100%;
+      width: 20%;
+      background: linear-gradient(90deg, var(--blue), var(--blue-light));
+      transition: width 0.6s ease;
+    }
+
+    /* Question content */
+    .panel-body {
+      padding: 28px 28px 24px;
+    }
+
+    .q-number {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,.35);
+      margin-bottom: 14px;
+    }
+
+    .q-text {
+      font-size: 16px;
+      line-height: 1.65;
+      color: rgba(255,255,255,.88);
+      margin-bottom: 24px;
+      font-weight: 400;
+    }
+
+    .q-text strong {
+      color: var(--white);
+      font-weight: 600;
+    }
+
+    /* Answer choices */
+    .choices {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .choice {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px 16px;
+      border-radius: var(--radius-md);
+      border: 1.5px solid rgba(255,255,255,.1);
+      cursor: pointer;
+      transition: var(--transition);
+      background: rgba(255,255,255,.03);
+    }
+
+    .choice:hover {
+      border-color: rgba(37,99,235,.5);
+      background: rgba(37,99,235,.08);
+    }
+
+    .choice.selected {
+      border-color: var(--blue);
+      background: rgba(37,99,235,.15);
+    }
+
+    .choice.correct {
+      border-color: var(--green);
+      background: rgba(16,185,129,.12);
+      animation: correct-pop 0.35s ease;
+    }
+
+    .choice.incorrect {
+      border-color: rgba(239,68,68,.6);
+      background: rgba(239,68,68,.08);
+      opacity: .55;
+    }
+
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to   { transform: rotate(360deg); }
+    }
+
+    @keyframes correct-pop {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.02); }
+      100% { transform: scale(1); }
+    }
+
+    .choice-letter {
+      width: 26px; height: 26px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(255,255,255,.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 700;
+      color: rgba(255,255,255,.6);
+      flex-shrink: 0;
+      transition: var(--transition);
+    }
+
+    .choice.selected .choice-letter {
+      background: var(--blue);
+      border-color: var(--blue);
+      color: white;
+    }
+
+    .choice.correct .choice-letter {
+      background: var(--green);
+      border-color: var(--green);
+      color: white;
+    }
+
+    .choice.incorrect .choice-letter {
+      border-color: rgba(239,68,68,.5);
+    }
+
+    .choice-text {
+      font-size: 14px;
+      color: rgba(255,255,255,.8);
+      line-height: 1.5;
+      padding-top: 2px;
+    }
+
+    /* Result reveal panel */
+    .answer-result {
+      display: none;
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      margin-bottom: 20px;
+      border: 1px solid;
+    }
+
+    .answer-result.show { display: block; }
+
+    .answer-result.correct-result {
+      background: rgba(16,185,129,.1);
+      border-color: rgba(16,185,129,.3);
+    }
+
+    .answer-result.incorrect-result {
+      background: rgba(239,68,68,.08);
+      border-color: rgba(239,68,68,.3);
+    }
+
+    .result-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--green);
+      margin-bottom: 6px;
+      text-transform: uppercase;
+      letter-spacing: .07em;
+    }
+
+    .result-header svg { width: 16px; height: 16px; }
+
+    .result-text {
+      font-size: 14px;
+      color: rgba(255,255,255,.75);
+      line-height: 1.55;
+    }
+
+    .result-text strong { color: var(--white); }
+
+    /* Panel bottom bar */
+    .panel-footer {
+      padding: 16px 28px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .panel-nav-btn {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 13px;
+      font-weight: 600;
+      color: rgba(255,255,255,.5);
+      background: rgba(255,255,255,.07);
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: var(--radius-sm);
+      padding: 8px 14px;
+      cursor: default;
+    }
+
+    .panel-submit-btn {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 13px;
+      font-weight: 600;
+      background: var(--blue);
+      color: white;
+      border: none;
+      border-radius: var(--radius-sm);
+      padding: 9px 18px;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .panel-submit-btn:hover:not(:disabled) {
+      background: #1D4ED8;
+    }
+
+    .panel-submit-btn:disabled {
+      opacity: .4;
+      cursor: default;
+    }
+
+    /* ============================================================
+       SECTION SPACING
+    ============================================================ */
+    section { padding: 100px 0; }
+
+    /* ============================================================
+       ABOUT SECTION
+    ============================================================ */
+    #about {
+      background: var(--off-white);
+      padding: 100px 0;
+    }
+
+    /* Instruction panel wrapper */
+    .about-instruction-panel {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      max-width: 900px;
+      margin: 0 auto 60px;
+    }
+
+    .instruction-topbar {
+      background: var(--navy);
+      padding: 14px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .instruction-topbar-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .instruction-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: rgba(255,255,255,.8);
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+
+    .instruction-status {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--green);
+      font-weight: 600;
+    }
+
+    .instruction-status .dot {
+      width: 6px; height: 6px;
+      background: var(--green);
+      border-radius: 50%;
+    }
+
+    .instruction-body {
+      padding: 40px 48px;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    .about-text h2 {
+      font-family: var(--font-display);
+      font-size: clamp(26px, 3.5vw, 36px);
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.2;
+      margin-bottom: 18px;
+    }
+
+    .about-text h2 em {
+      font-style: normal;
+      color: var(--blue);
+    }
+
+    .about-text p {
+      font-size: 16px;
+      color: var(--text-secondary);
+      line-height: 1.75;
+      margin-bottom: 16px;
+    }
+
+    /* Stats panel */
+    .about-stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .stat-card {
+      background: var(--slate-100);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      padding: 22px 20px;
+      text-align: center;
+    }
+
+    .stat-card .stat-num {
+      font-family: var(--font-display);
+      font-size: 36px;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+
+    .stat-card .stat-num span { color: var(--blue); }
+
+    .stat-card .stat-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: .07em;
+    }
+
+    .philosophy-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 24px;
+    }
+
+    .pill {
+      background: var(--blue-pale);
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 13px;
+      border-radius: 100px;
+      border: 1px solid rgba(37,99,235,.15);
+    }
+
+    /* ============================================================
+       SERVICES SECTION
+    ============================================================ */
+    #services {
+      background: var(--white);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .service-card {
+      background: var(--white);
+      border: 1.5px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      padding: 28px 24px;
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: var(--blue);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.3s ease;
+    }
+
+    .service-card:hover {
+      border-color: rgba(37,99,235,.3);
+      box-shadow: var(--shadow-lg);
+      transform: translateY(-4px);
+    }
+
+    .service-card:hover::before {
+      transform: scaleX(1);
+    }
+
+    .service-card.featured {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: white;
+    }
+
+    .service-card.featured::before {
+      transform: scaleX(1);
+      background: var(--blue-light);
+    }
+
+    .service-module-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 16px;
+    }
+
+    .service-card.featured .service-module-tag {
+      color: var(--blue-light);
+    }
+
+    .service-module-num {
+      width: 20px; height: 20px;
+      background: var(--blue-pale);
+      border-radius: 5px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10px;
+      font-weight: 800;
+      color: var(--blue);
+    }
+
+    .service-card.featured .service-module-num {
+      background: rgba(37,99,235,.3);
+      color: var(--blue-light);
+    }
+
+    .service-icon {
+      width: 48px; height: 48px;
+      background: var(--blue-pale);
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+      font-size: 22px;
+    }
+
+    .service-card.featured .service-icon {
+      background: rgba(37,99,235,.25);
+    }
+
+    .service-title {
+      font-family: var(--font-display);
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 10px;
+      line-height: 1.25;
+    }
+
+    .service-card.featured .service-title { color: var(--white); }
+
+    .service-desc {
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.65;
+      margin-bottom: 18px;
+    }
+
+    .service-card.featured .service-desc { color: rgba(255,255,255,.65); }
+
+    .service-features {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .service-features li {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    .service-card.featured .service-features li { color: rgba(255,255,255,.7); }
+
+    .service-features li::before {
+      content: '';
+      width: 5px; height: 5px;
+      background: var(--blue);
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .service-card.featured .service-features li::before { background: var(--blue-light); }
+
+    /* ============================================================
+       WHY CHOOSE US / RESULTS SECTION
+    ============================================================ */
+    #results {
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    .results-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: start;
+    }
+
+    .results-left .section-heading { color: var(--white); }
+    .results-left .section-sub { color: rgba(255,255,255,.6); }
+
+    .benefits-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-top: 36px;
+    }
+
+    .benefit-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 16px 18px;
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(255,255,255,.07);
+      border-radius: var(--radius-md);
+      transition: var(--transition);
+    }
+
+    .benefit-item:hover {
+      background: rgba(37,99,235,.12);
+      border-color: rgba(37,99,235,.25);
+    }
+
+    .benefit-icon {
+      width: 38px; height: 38px;
+      background: rgba(37,99,235,.2);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    .benefit-text h4 {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--white);
+      margin-bottom: 3px;
+    }
+
+    .benefit-text p {
+      font-size: 13px;
+      color: rgba(255,255,255,.55);
+      line-height: 1.55;
+    }
+
+    /* Score report cards */
+    .results-right {}
+
+    .score-report-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .score-report-card {
+      background: var(--navy-light);
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      overflow: hidden;
+    }
+
+    .score-report-card .report-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+
+    .report-student {
+      font-size: 14px;
+      font-weight: 600;
+      color: rgba(255,255,255,.8);
+    }
+
+    .report-date {
+      font-size: 12px;
+      color: rgba(255,255,255,.35);
+    }
+
+    .score-comparison {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .score-box {
+      text-align: center;
+    }
+
+    .score-label {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,.4);
+      margin-bottom: 4px;
+    }
+
+    .score-value {
+      font-family: var(--font-display);
+      font-size: 36px;
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    .score-box.before .score-value { color: rgba(255,255,255,.5); }
+    .score-box.after .score-value { color: var(--green); }
+
+    .score-arrow {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      flex: 1;
+    }
+
+    .score-arrow .arrow-line {
+      width: 100%;
+      height: 2px;
+      background: linear-gradient(90deg, rgba(255,255,255,.15), var(--green));
+      position: relative;
+    }
+
+    .score-arrow .arrow-line::after {
+      content: '▶';
+      position: absolute;
+      right: -4px;
+      top: -8px;
+      font-size: 10px;
+      color: var(--green);
+    }
+
+    .score-arrow .improvement-badge {
+      margin-top: 10px;
+      background: rgba(16,185,129,.15);
+      border: 1px solid rgba(16,185,129,.3);
+      border-radius: 100px;
+      padding: 3px 10px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--green);
+    }
+
+    .score-bar-section {
+      margin-top: 18px;
+    }
+
+    .score-bar-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .score-bar-label {
+      font-size: 11px;
+      color: rgba(255,255,255,.5);
+      width: 90px;
+      flex-shrink: 0;
+    }
+
+    .score-bar-track {
+      flex: 1;
+      height: 6px;
+      background: rgba(255,255,255,.08);
+      border-radius: 3px;
+      overflow: hidden;
+    }
+
+    .score-bar-fill {
+      height: 100%;
+      border-radius: 3px;
+      background: linear-gradient(90deg, var(--blue), var(--blue-light));
+    }
+
+    .score-bar-fill.green {
+      background: linear-gradient(90deg, var(--green), #34D399);
+    }
+
+    .score-bar-num {
+      font-size: 11px;
+      font-weight: 600;
+      color: rgba(255,255,255,.6);
+      width: 28px;
+      text-align: right;
+      flex-shrink: 0;
+    }
+
+    /* ============================================================
+       TESTIMONIALS SECTION
+    ============================================================ */
+    #testimonials {
+      background: var(--off-white);
+    }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .testimonial-card {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      padding: 28px 24px;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+    }
+
+    .testimonial-card:hover {
+      box-shadow: var(--shadow-md);
+      transform: translateY(-3px);
+    }
+
+    .testimonial-card.featured {
+      background: var(--navy);
+      border-color: var(--navy);
+      grid-column: span 2;
+    }
+
+    .testimonial-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 18px;
+    }
+
+    .testimonial-score-badge {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--green-pale);
+      border: 1px solid rgba(16,185,129,.25);
+      border-radius: 100px;
+      padding: 5px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--green);
+    }
+
+    .testimonial-card.featured .testimonial-score-badge {
+      background: rgba(16,185,129,.15);
+      border-color: rgba(16,185,129,.3);
+    }
+
+    .testimonial-stars {
+      display: flex;
+      gap: 2px;
+    }
+
+    .testimonial-stars span { color: var(--amber); font-size: 14px; }
+
+    .testimonial-quote {
+      font-size: 15px;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      margin-bottom: 22px;
+      font-style: italic;
+    }
+
+    .testimonial-card.featured .testimonial-quote {
+      color: rgba(255,255,255,.7);
+      font-size: 16px;
+    }
+
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .author-avatar {
+      width: 42px; height: 42px;
+      border-radius: 50%;
+      background: var(--blue-pale);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--blue);
+      flex-shrink: 0;
+    }
+
+    .testimonial-card.featured .author-avatar {
+      background: rgba(37,99,235,.3);
+      color: var(--blue-light);
+    }
+
+    .author-name {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .testimonial-card.featured .author-name { color: var(--white); }
+
+    .author-detail {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .testimonial-card.featured .author-detail { color: rgba(255,255,255,.45); }
+
+    /* ============================================================
+       PRICING SECTION
+    ============================================================ */
+    #pricing {
+      background: var(--white);
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      align-items: start;
+    }
+
+    .pricing-card {
+      background: var(--white);
+      border: 1.5px solid var(--slate-200);
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      transition: var(--transition);
+    }
+
+    .pricing-card:hover {
+      box-shadow: var(--shadow-lg);
+      transform: translateY(-4px);
+    }
+
+    .pricing-card.popular {
+      border-color: var(--blue);
+      box-shadow: var(--shadow-blue);
+      position: relative;
+      transform: translateY(-8px);
+    }
+
+    .pricing-card.popular:hover {
+      transform: translateY(-12px);
+    }
+
+    .popular-badge {
+      background: var(--blue);
+      color: white;
+      text-align: center;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      padding: 8px;
+    }
+
+    .pricing-header {
+      padding: 28px 28px 20px;
+      border-bottom: 1px solid var(--slate-100);
+    }
+
+    .pricing-tier {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 8px;
+    }
+
+    .pricing-name {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .pricing-desc {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .pricing-price {
+      padding: 20px 28px;
+      display: flex;
+      align-items: baseline;
+      gap: 4px;
+    }
+
+    .price-amount {
+      font-family: var(--font-display);
+      font-size: 44px;
+      font-weight: 800;
+      color: var(--text-primary);
+      line-height: 1;
+    }
+
+    .price-currency {
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      margin-bottom: 4px;
+    }
+
+    .price-period {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-left: 4px;
+    }
+
+    .pricing-features {
+      padding: 0 28px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .pricing-features li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.45;
+    }
+
+    .pricing-features li .feat-icon {
+      width: 18px; height: 18px;
+      border-radius: 50%;
+      background: var(--green-pale);
+      border: 1px solid rgba(16,185,129,.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .pricing-features li .feat-icon svg {
+      width: 9px; height: 9px;
+      color: var(--green);
+    }
+
+    .pricing-cta {
+      padding: 0 28px 28px;
+    }
+
+    .pricing-cta .btn { width: 100%; justify-content: center; }
+
+    .pricing-note {
+      text-align: center;
+      margin-top: 36px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .pricing-note a {
+      color: var(--blue);
+      font-weight: 600;
+      text-decoration: underline;
+    }
+
+    /* ============================================================
+       FAQ SECTION
+    ============================================================ */
+    #faq {
+      background: var(--off-white);
+    }
+
+    .faq-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .faq-item {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: var(--transition);
+    }
+
+    .faq-item.open {
+      border-color: rgba(37,99,235,.3);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .faq-question {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 18px 20px;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .faq-q-text {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-primary);
+      line-height: 1.4;
+    }
+
+    .faq-icon {
+      width: 24px; height: 24px;
+      border: 1.5px solid var(--slate-200);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: var(--transition);
+    }
+
+    .faq-item.open .faq-icon {
+      background: var(--blue);
+      border-color: var(--blue);
+      transform: rotate(45deg);
+    }
+
+    .faq-icon svg { width: 10px; height: 10px; color: var(--slate-600); }
+    .faq-item.open .faq-icon svg { color: white; }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.38s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .faq-answer-inner {
+      padding: 0 20px 18px;
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      border-top: 1px solid var(--slate-100);
+      padding-top: 14px;
+    }
+
+    /* ============================================================
+       CONTACT SECTION
+    ============================================================ */
+    #contact {
+      background: var(--white);
+    }
+
+    .contact-inner {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 72px;
+      align-items: start;
+    }
+
+    .contact-info {}
+
+    .contact-info h2 {
+      font-family: var(--font-display);
+      font-size: clamp(26px, 3.5vw, 38px);
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+
+    .contact-info h2 em {
+      font-style: normal;
+      color: var(--blue);
+    }
+
+    .contact-info p {
+      font-size: 16px;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      margin-bottom: 32px;
+    }
+
+    .contact-methods {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .contact-method {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 14px 16px;
+      background: var(--off-white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-md);
+    }
+
+    .contact-method-icon {
+      width: 40px; height: 40px;
+      background: var(--blue-pale);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    .contact-method-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 2px;
+    }
+
+    .contact-method-value {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+
+    /* Contact form */
+    .contact-form-wrap {
+      background: var(--off-white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-xl);
+      padding: 36px;
+    }
+
+    .form-title {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .form-subtitle {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 28px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+
+    .form-group label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      letter-spacing: .04em;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      font-family: var(--font-body);
+      font-size: 14px;
+      color: var(--text-primary);
+      background: var(--white);
+      border: 1.5px solid var(--slate-200);
+      border-radius: var(--radius-sm);
+      padding: 11px 14px;
+      transition: var(--transition);
+      outline: none;
+      width: 100%;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--blue);
+      box-shadow: 0 0 0 3px rgba(37,99,235,.12);
+    }
+
+    .form-group input.error,
+    .form-group select.error,
+    .form-group textarea.error {
+      border-color: #EF4444;
+    }
+
+    .form-error-msg {
+      font-size: 12px;
+      color: #EF4444;
+      display: none;
+    }
+
+    .form-error-msg.visible { display: block; }
+
+    .form-group textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    .form-group select {
+      appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%2394A3B8' d='M1 1l5 5 5-5'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 12px center;
+      padding-right: 34px;
+    }
+
+    .form-submit-btn {
+      width: 100%;
+      justify-content: center;
+      margin-top: 8px;
+    }
+
+    /* Form success state */
+    .form-success {
+      display: none;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .form-success.show { display: block; }
+
+    .success-icon {
+      width: 60px; height: 60px;
+      background: var(--green-pale);
+      border: 2px solid rgba(16,185,129,.3);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      font-size: 26px;
+    }
+
+    .form-success h3 {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 8px;
+    }
+
+    .form-success p {
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    /* ============================================================
+       FOOTER
+    ============================================================ */
+    #footer {
+      background: var(--navy);
+      color: var(--white);
+      padding: 70px 0 30px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 48px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid rgba(255,255,255,.07);
+    }
+
+    .footer-brand .logo-text {
+      margin-bottom: 14px;
+      display: block;
+      font-size: 22px;
+    }
+
+    .footer-brand p {
+      font-size: 14px;
+      color: rgba(255,255,255,.5);
+      line-height: 1.7;
+      margin-bottom: 24px;
+      max-width: 280px;
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 10px;
+    }
+
+    .social-btn {
+      width: 36px; height: 36px;
+      background: rgba(255,255,255,.07);
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      transition: var(--transition);
+      cursor: pointer;
+    }
+
+    .social-btn:hover {
+      background: rgba(37,99,235,.3);
+      border-color: rgba(37,99,235,.5);
+    }
+
+    .footer-col h4 {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,.45);
+      margin-bottom: 18px;
+    }
+
+    .footer-col ul {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-col ul li a {
+      font-size: 14px;
+      color: rgba(255,255,255,.6);
+      transition: var(--transition);
+    }
+
+    .footer-col ul li a:hover {
+      color: var(--white);
+    }
+
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 28px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .footer-bottom p {
+      font-size: 13px;
+      color: rgba(255,255,255,.3);
+    }
+
+    .footer-bottom-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .footer-bottom-links a {
+      font-size: 13px;
+      color: rgba(255,255,255,.35);
+      transition: var(--transition);
+    }
+
+    .footer-bottom-links a:hover { color: rgba(255,255,255,.7); }
+
+    /* Footer CTA banner */
+    .footer-cta-banner {
+      background: linear-gradient(135deg, var(--navy-light), rgba(37,99,235,.2));
+      border: 1px solid rgba(37,99,235,.25);
+      border-radius: var(--radius-xl);
+      padding: 48px 48px;
+      margin-bottom: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+
+    .footer-cta-text h2 {
+      font-family: var(--font-display);
+      font-size: clamp(24px, 3vw, 34px);
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+
+    .footer-cta-text p {
+      font-size: 15px;
+      color: rgba(255,255,255,.6);
+    }
+
+    .footer-cta-btns {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      flex-shrink: 0;
+    }
+
+    /* ============================================================
+       SCROLL PROGRESS BAR
+    ============================================================ */
+    #scroll-progress {
+      position: fixed;
+      top: 66px; left: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--blue), var(--blue-light));
+      z-index: 999;
+      width: 0%;
+      transition: width 0.1s linear;
+    }
+
+    /* ============================================================
+       RESPONSIVE — TABLET
+    ============================================================ */
+    @media (max-width: 960px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+        gap: 48px;
+      }
+
+      .hero-right { order: -1; }
+
+      .about-grid { grid-template-columns: 1fr; }
+
+      .services-grid { grid-template-columns: 1fr 1fr; }
+
+      .results-inner { grid-template-columns: 1fr; gap: 48px; }
+
+      .testimonials-grid { grid-template-columns: 1fr 1fr; }
+
+      .testimonial-card.featured { grid-column: span 2; }
+
+      .pricing-grid { grid-template-columns: 1fr; max-width: 420px; margin: 0 auto; }
+
+      .pricing-card.popular { transform: none; }
+
+      .faq-grid { grid-template-columns: 1fr; }
+
+      .contact-inner { grid-template-columns: 1fr; gap: 48px; }
+
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 36px; }
+
+      .instruction-body { padding: 28px 24px; }
+
+      .footer-cta-banner { padding: 36px; }
+    }
+
+    /* ============================================================
+       RESPONSIVE — MOBILE
+    ============================================================ */
+    @media (max-width: 640px) {
+      section { padding: 72px 0; }
+
+      .nav-links,
+      .nav-timer,
+      .nav-cta { display: none; }
+
+      .hamburger { display: flex; }
+
+      .services-grid { grid-template-columns: 1fr; }
+
+      .testimonials-grid { grid-template-columns: 1fr; }
+
+      .testimonial-card.featured { grid-column: span 1; }
+
+      .about-stats { grid-template-columns: 1fr 1fr; }
+
+      .footer-grid { grid-template-columns: 1fr; }
+
+      .footer-cta-banner {
+        padding: 28px 24px;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .footer-cta-btns { width: 100%; }
+
+      .footer-cta-btns .btn { flex: 1; justify-content: center; }
+
+      .form-row { grid-template-columns: 1fr; }
+
+      .score-comparison { gap: 12px; }
+
+      .contact-form-wrap { padding: 24px 20px; }
+
+      .hero-ctas { gap: 10px; }
+
+      .hero-ctas .btn { font-size: 14px; padding: 12px 20px; }
+
+      .panel-body { padding: 20px 18px 16px; }
+
+      .panel-footer { padding: 12px 18px 18px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ============================================================
+       SCROLL PROGRESS BAR
+  ============================================================ -->
+  <div id="scroll-progress" role="progressbar" aria-label="Page scroll progress"></div>
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <nav id="navbar" aria-label="Main navigation">
+    <div class="container">
+      <div class="nav-inner">
+
+        <!-- Logo -->
+        <a href="#hero" class="nav-logo" aria-label="ReadySet1600 Home">
+          <div class="logo-badge" aria-hidden="true">RS</div>
+          <span class="logo-text">ReadySet<span>1600</span></span>
+        </a>
+
+        <!-- Desktop nav links -->
+        <div class="nav-links" role="list">
+          <a href="#about" role="listitem">About</a>
+          <a href="#services" role="listitem">Services</a>
+          <a href="#results" role="listitem">Results</a>
+          <a href="#pricing" role="listitem">Pricing</a>
+          <a href="#faq" role="listitem">FAQ</a>
+          <a href="#contact" role="listitem">Contact</a>
+        </div>
+
+        <!-- Right side -->
+        <div class="nav-cta">
+          <!-- Timer-inspired element -->
+          <div class="nav-timer" aria-label="Free consultation offer">
+            <svg class="timer-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <circle cx="8" cy="9" r="5.5" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M8 6v3l2 1.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M6 2h4M8 2v2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            Free Consult
+          </div>
+          <a href="#contact" class="btn btn-primary">Book Now</a>
+        </div>
+
+        <!-- Hamburger (mobile) -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu" role="navigation" aria-label="Mobile navigation">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#results">Results</a>
+    <a href="#testimonials">Testimonials</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+    <div class="mobile-cta">
+      <a href="#contact" class="btn btn-primary">Book a Free Consultation</a>
+    </div>
+  </div>
+
+
+  <!-- ============================================================
+       HERO SECTION
+  ============================================================ -->
+  <section id="hero" aria-label="Hero — Welcome to ReadySet1600">
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+
+    <div class="container">
+      <div class="hero-inner">
+
+        <!-- Left: Copy -->
+        <div class="hero-left">
+
+          <div class="hero-module-label" aria-label="Section indicator">
+            <span class="module-badge">Module 1</span>
+            <span class="module-label-text">Your Score Journey Starts Here</span>
+          </div>
+
+          <h1 class="hero-heading">
+            Ready.<br>
+            Set.<br>
+            <span class="score">Outscore</span> the SAT.
+          </h1>
+
+          <p class="hero-sub">
+            Personalized SAT tutoring that meets students where they are — and takes them exactly where they need to go. No filler, no fluff. Just results.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#contact" class="btn btn-primary btn-lg">
+              <!-- Arrow right icon -->
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              Start Your Score Plan
+            </a>
+            <a href="#services" class="btn btn-ghost btn-lg">View Services</a>
+          </div>
+
+          <div class="hero-trust" aria-label="Trust indicators">
+            <div class="trust-item">
+              <span class="check" aria-hidden="true">
+                <svg viewBox="0 0 10 8" fill="none"><path d="M1 4l3 3 5-6" stroke="#10B981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              100-point avg. improvement
+            </div>
+            <div class="trust-item">
+              <span class="check" aria-hidden="true">
+                <svg viewBox="0 0 10 8" fill="none"><path d="M1 4l3 3 5-6" stroke="#10B981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              Digital SAT specialists
+            </div>
+            <div class="trust-item">
+              <span class="check" aria-hidden="true">
+                <svg viewBox="0 0 10 8" fill="none"><path d="M1 4l3 3 5-6" stroke="#10B981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              Free first consultation
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right: Interactive Question Panel -->
+        <div class="hero-right" aria-label="Interactive demo question">
+
+          <div class="question-panel" role="region" aria-label="SAT practice question demo">
+
+            <!-- Top bar -->
+            <div class="panel-topbar" aria-label="Exam interface header">
+              <div class="panel-section-info">
+                <span class="panel-section-dot" aria-hidden="true"></span>
+                <span class="panel-section-name">SAT — Section 1</span>
+              </div>
+              <div class="panel-timer" aria-label="Time remaining">
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <circle cx="8" cy="9" r="5.5" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M8 6v3l2 1.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                  <path d="M6 2h4M8 2v2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                <span id="hero-timer" aria-live="polite">32:00</span>
+              </div>
+            </div>
+
+            <!-- Progress bar -->
+            <div class="panel-progress-bar" role="progressbar" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" aria-label="Section progress">
+              <div class="panel-progress-fill" id="panel-progress"></div>
+            </div>
+
+            <!-- Question body -->
+            <div class="panel-body">
+              <p class="q-number">Question 1 of 5 · Reading and Writing</p>
+
+              <p class="q-text">
+                A student scored a <strong>1080</strong> on their first SAT attempt. After enrolling in targeted tutoring focused on their specific weak areas, their score improved by over <strong>150 points</strong>. Which factor <em>most likely</em> contributed to this improvement?
+              </p>
+
+              <!-- Answer choices — click to reveal -->
+              <div class="choices" id="hero-choices" role="radiogroup" aria-label="Answer choices">
+
+                <div class="choice" data-correct="false" role="radio" tabindex="0" aria-checked="false" aria-label="Choice A: Generic prep course">
+                  <span class="choice-letter" aria-hidden="true">A</span>
+                  <span class="choice-text">Completing a generic, one-size-fits-all prep course</span>
+                </div>
+
+                <div class="choice" data-correct="false" role="radio" tabindex="0" aria-checked="false" aria-label="Choice B: Memorizing formulas">
+                  <span class="choice-letter" aria-hidden="true">B</span>
+                  <span class="choice-text">Memorizing formulas without understanding the test format</span>
+                </div>
+
+                <div class="choice" data-correct="true" role="radio" tabindex="0" aria-checked="false" aria-label="Choice C: Personalized instruction">
+                  <span class="choice-letter" aria-hidden="true">C</span>
+                  <span class="choice-text">Personalized instruction targeting their exact weak areas, with timed practice and structured review</span>
+                </div>
+
+                <div class="choice" data-correct="false" role="radio" tabindex="0" aria-checked="false" aria-label="Choice D: Cramming the night before">
+                  <span class="choice-letter" aria-hidden="true">D</span>
+                  <span class="choice-text">Cramming the night before with practice tests alone</span>
+                </div>
+
+              </div>
+
+              <!-- Correct answer reveal -->
+              <div class="answer-result correct-result" id="answer-result-correct" role="alert" aria-live="polite">
+                <div class="result-header">
+                  <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M5 8l2.5 2.5L11 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  Correct! — That's exactly what we do.
+                </div>
+                <p class="result-text">
+                  <strong>ReadySet1600</strong> builds every student a personalized study plan, targets specific weak areas, and builds real test-day confidence. That's why our students improve — on average — by <strong>100+ points</strong>.
+                </p>
+              </div>
+
+              <!-- Incorrect answer reveal -->
+              <div class="answer-result incorrect-result" id="answer-result-incorrect" role="alert" aria-live="polite">
+                <div class="result-header" style="color:#EF4444;">
+                  <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <circle cx="8" cy="8" r="7" stroke="#EF4444" stroke-width="1.5"/>
+                    <path d="M5.5 5.5l5 5M10.5 5.5l-5 5" stroke="#EF4444" stroke-width="1.6" stroke-linecap="round"/>
+                  </svg>
+                  Not quite — the correct answer is C.
+                </div>
+                <p class="result-text">
+                  Personalized, targeted instruction is the #1 driver of real score improvement — which is the foundation of everything <strong>ReadySet1600</strong> does. No filler, no guesswork, just results.
+                </p>
+              </div>
+
+            </div>
+
+            <!-- Panel footer -->
+            <div class="panel-footer">
+              <div class="panel-nav-btn" aria-label="Back button (inactive)">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                  <path d="M8 2L4 6l4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Back
+              </div>
+
+              <button type="button" class="panel-submit-btn" id="submit-btn" disabled aria-disabled="true">
+                Submit Answer
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                  <path d="M4 2l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+
+          </div><!-- end .question-panel -->
+
+        </div><!-- end .hero-right -->
+
+      </div><!-- end .hero-inner -->
+    </div><!-- end .container -->
+  </section>
+
+
+  <!-- ============================================================
+       ABOUT SECTION
+  ============================================================ -->
+  <section id="about" aria-label="About ReadySet1600">
+    <div class="container">
+
+      <div class="section-header">
+        <div class="section-tag"><span class="dot" aria-hidden="true"></span> About the Program</div>
+        <h2 class="section-heading">Before we begin, <em>read these directions.</em></h2>
+        <p class="section-sub">Every good test starts with clear instructions. Here's everything you need to know about ReadySet1600 before your first session.</p>
+      </div>
+
+      <!-- Instruction Panel Wrapper (SAT-style) -->
+      <div class="about-instruction-panel">
+
+        <div class="instruction-topbar" aria-label="Instruction panel header">
+          <div class="instruction-topbar-left">
+            <span class="instruction-title">About ReadySet1600</span>
+          </div>
+          <div class="instruction-status">
+            <span class="dot" aria-hidden="true"></span>
+            Program Active
+          </div>
+        </div>
+
+        <div class="instruction-body">
+          <div class="about-grid">
+
+            <div class="about-text">
+              <h2>Expert SAT prep, <em>built around you.</em></h2>
+              <p>
+                ReadySet1600 was built on one simple belief: every student is capable of a dramatically better SAT score with the right instruction, strategy, and support. Not generic content — targeted, personalized guidance.
+              </p>
+              <p>
+                We specialize in the <strong>Digital SAT</strong>, and our sessions go beyond practice questions. Students learn <em>why</em> the SAT works the way it does, how to think under pressure, and how to find points they're currently leaving on the table.
+              </p>
+              <p>
+                Whether you're aiming for a baseline improvement or chasing a near-perfect score, we build a plan that fits your timeline, your schedule, and your goals — not a cookie-cutter curriculum.
+              </p>
+
+              <div class="philosophy-pills" aria-label="Teaching philosophy highlights">
+                <span class="pill">Diagnostic-First Approach</span>
+                <span class="pill">Digital SAT Native</span>
+                <span class="pill">Student-Centered</span>
+                <span class="pill">Score-Focused</span>
+                <span class="pill">No Filler Prep</span>
+              </div>
+            </div>
+
+            <div class="about-stats" aria-label="Key statistics">
+              <div class="stat-card">
+                <p class="stat-num">100<span>+</span></p>
+                <p class="stat-label">Avg. Point Improvement</p>
+              </div>
+              <div class="stat-card">
+                <p class="stat-num">3<span>×</span></p>
+                <p class="stat-label">Score Faster than Self-Study</p>
+              </div>
+              <div class="stat-card">
+                <p class="stat-num">1<span>:1</span></p>
+                <p class="stat-label">Personalized Attention</p>
+              </div>
+              <div class="stat-card">
+                <p class="stat-num">98<span>%</span></p>
+                <p class="stat-label">Student Satisfaction</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div><!-- end instruction panel -->
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SERVICES SECTION
+  ============================================================ -->
+  <section id="services" aria-label="Our Services">
+    <div class="container">
+
+      <div class="section-header">
+        <div class="section-tag"><span class="dot" aria-hidden="true"></span> What We Offer</div>
+        <h2 class="section-heading">Choose your <em>module.</em></h2>
+        <p class="section-sub">Every service is designed to move the needle on your score. Pick the format that fits, or let us build you a custom plan.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <!-- Service 1: 1-on-1 Tutoring -->
+        <div class="service-card featured" role="article" aria-label="1-on-1 Tutoring - Featured">
+          <div class="service-module-tag">
+            <div class="service-module-num" aria-hidden="true">01</div>
+            Most Popular
+          </div>
+          <div class="service-icon" aria-hidden="true">🎯</div>
+          <h3 class="service-title">1-on-1 Private Tutoring</h3>
+          <p class="service-desc">The gold standard of SAT prep. Every session is fully tailored to your exact needs — your pace, your weak spots, your schedule.</p>
+          <ul class="service-features" aria-label="Features">
+            <li>Custom study plan from Day 1</li>
+            <li>Live, interactive sessions via video or in-person</li>
+            <li>Session-by-session progress tracking</li>
+            <li>Flexible scheduling — evenings & weekends</li>
+          </ul>
+        </div>
+
+        <!-- Service 2: Small Group -->
+        <div class="service-card" role="article" aria-label="Small Group Tutoring">
+          <div class="service-module-tag">
+            <div class="service-module-num" aria-hidden="true">02</div>
+            Group Format
+          </div>
+          <div class="service-icon" aria-hidden="true">👥</div>
+          <h3 class="service-title">Small Group Tutoring</h3>
+          <p class="service-desc">High-quality instruction in a focused group of 2–4 students. Great for motivated students who thrive in a collaborative environment.</p>
+          <ul class="service-features" aria-label="Features">
+            <li>Max 4 students per group</li>
+            <li>Shared strategy sessions</li>
+            <li>Competitive, motivating atmosphere</li>
+            <li>Lower cost per session</li>
+          </ul>
+        </div>
+
+        <!-- Service 3: Diagnostic -->
+        <div class="service-card" role="article" aria-label="Diagnostic Testing">
+          <div class="service-module-tag">
+            <div class="service-module-num" aria-hidden="true">03</div>
+            Diagnostic
+          </div>
+          <div class="service-icon" aria-hidden="true">📊</div>
+          <h3 class="service-title">Diagnostic Testing</h3>
+          <p class="service-desc">A full-length, official-format diagnostic that pinpoints exactly where your score is leaking — and shows you the fastest path to improvement.</p>
+          <ul class="service-features" aria-label="Features">
+            <li>Official Digital SAT format</li>
+            <li>Scored with skill-level breakdown</li>
+            <li>Detailed score report + debrief</li>
+            <li>Recommended as first step for all students</li>
+          </ul>
+        </div>
+
+        <!-- Service 4: Study Plan -->
+        <div class="service-card" role="article" aria-label="Personalized Study Plans">
+          <div class="service-module-tag">
+            <div class="service-module-num" aria-hidden="true">04</div>
+            Strategy
+          </div>
+          <div class="service-icon" aria-hidden="true">📋</div>
+          <h3 class="service-title">Personalized Study Plans</h3>
+          <p class="service-desc">Not sure how to structure your prep? We build you a week-by-week roadmap based on your test date, current score, and target score.</p>
+          <ul class="service-features" aria-label="Features">
+            <li>Test-date–aware timeline</li>
+            <li>Daily &amp; weekly study goals</li>
+            <li>Curated practice resources</li>
+            <li>Adjusts as you improve</li>
+          </ul>
+        </div>
+
+        <!-- Service 5: Digital SAT Strategy -->
+        <div class="service-card" role="article" aria-label="Digital SAT Strategy">
+          <div class="service-module-tag">
+            <div class="service-module-num" aria-hidden="true">05</div>
+            Digital SAT
+          </div>
+          <div class="service-icon" aria-hidden="true">💻</div>
+          <h3 class="service-title">Digital SAT Strategy</h3>
+          <p class="service-desc">The Digital SAT has its own rules. Learn the adaptive format, Desmos strategies, pacing tactics, and platform shortcuts that give you an edge.</p>
+          <ul class="service-features" aria-label="Features">
+            <li>Bluebook app practice integration</li>
+            <li>Adaptive module strategy</li>
+            <li>Desmos calculator techniques</li>
+            <li>Interface navigation mastery</li>
+          </ul>
+        </div>
+
+        <!-- Service 6: Practice Test Review -->
+        <div class="service-card" role="article" aria-label="Practice Test Review">
+          <div class="service-module-tag">
+            <div class="service-module-num" aria-hidden="true">06</div>
+            Review
+          </div>
+          <div class="service-icon" aria-hidden="true">🔍</div>
+          <h3 class="service-title">Practice Test Review</h3>
+          <p class="service-desc">Taking practice tests is only useful if you properly review them. We go deep on every missed question — teaching the concept, not just the answer.</p>
+          <ul class="service-features" aria-label="Features">
+            <li>Error pattern analysis</li>
+            <li>Concept-level explanations</li>
+            <li>Timing review &amp; pacing strategy</li>
+            <li>Question type categorization</li>
+          </ul>
+        </div>
+
+      </div><!-- end .services-grid -->
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       RESULTS / WHY CHOOSE US SECTION
+  ============================================================ -->
+  <section id="results" aria-label="Results and Why Choose ReadySet1600">
+    <div class="container">
+      <div class="results-inner">
+
+        <!-- Left: Benefits -->
+        <div class="results-left">
+          <div class="section-tag" style="background:rgba(37,99,235,.15); border-color:rgba(37,99,235,.3);">
+            <span class="dot" aria-hidden="true" style="background:var(--blue-light)"></span>
+            Why ReadySet1600
+          </div>
+          <h2 class="section-heading">More than prep.<br><em>A real advantage.</em></h2>
+          <p class="section-sub">
+            We don't just teach test content — we teach students how to take the SAT. There's a significant difference.
+          </p>
+
+          <div class="benefits-list" aria-label="Program benefits">
+
+            <div class="benefit-item">
+              <div class="benefit-icon" aria-hidden="true">🎯</div>
+              <div class="benefit-text">
+                <h4>Targeted Weak-Area Focus</h4>
+                <p>We identify exactly where you're losing points — then systematically close those gaps first.</p>
+              </div>
+            </div>
+
+            <div class="benefit-item">
+              <div class="benefit-icon" aria-hidden="true">⏱️</div>
+              <div class="benefit-text">
+                <h4>Pacing &amp; Timing Mastery</h4>
+                <p>Most students know the content but run out of time. We build test-pace fluency into every session.</p>
+              </div>
+            </div>
+
+            <div class="benefit-item">
+              <div class="benefit-icon" aria-hidden="true">💡</div>
+              <div class="benefit-text">
+                <h4>Strategy Over Memorization</h4>
+                <p>Understanding <em>why</em> an answer is correct beats memorizing patterns every time.</p>
+              </div>
+            </div>
+
+            <div class="benefit-item">
+              <div class="benefit-icon" aria-hidden="true">📈</div>
+              <div class="benefit-text">
+                <h4>Accountability &amp; Structure</h4>
+                <p>Weekly check-ins, progress milestones, and clear goals keep students on track between sessions.</p>
+              </div>
+            </div>
+
+            <div class="benefit-item">
+              <div class="benefit-icon" aria-hidden="true">🧠</div>
+              <div class="benefit-text">
+                <h4>Test-Day Confidence</h4>
+                <p>Students arrive on test day having simulated the experience dozens of times. No surprises.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Right: Score Report Cards -->
+        <div class="results-right" aria-label="Student score improvements">
+
+          <div style="margin-bottom:20px">
+            <div class="section-tag" style="background:rgba(37,99,235,.15); border-color:rgba(37,99,235,.3);">
+              <span class="dot" aria-hidden="true" style="background:var(--blue-light)"></span>
+              Score Reports
+            </div>
+            <h3 style="font-family:var(--font-display); font-size:22px; font-weight:700; color:var(--white); margin-bottom:6px; line-height:1.2;">Real students. Real scores.<br>Real improvements.</h3>
+            <p style="font-size:13px; color:rgba(255,255,255,.5);">Composite score improvements from ReadySet1600 students.</p>
+          </div>
+
+          <div class="score-report-stack">
+
+            <!-- Score Report 1 -->
+            <div class="score-report-card" role="article" aria-label="Student score report 1">
+              <div class="report-header">
+                <span class="report-student">Student A — Rising Junior</span>
+                <span class="report-date">8-Week Program</span>
+              </div>
+              <div class="score-comparison">
+                <div class="score-box before">
+                  <p class="score-label">Before</p>
+                  <p class="score-value" aria-label="Before score: 1080">1080</p>
+                </div>
+                <div class="score-arrow">
+                  <div class="arrow-line" aria-hidden="true"></div>
+                  <div class="improvement-badge" aria-label="Improvement: plus 230 points">+230 pts</div>
+                </div>
+                <div class="score-box after">
+                  <p class="score-label">After</p>
+                  <p class="score-value" aria-label="After score: 1310">1310</p>
+                </div>
+              </div>
+              <div class="score-bar-section" aria-label="Section breakdown">
+                <div class="score-bar-row">
+                  <span class="score-bar-label">Reading &amp; Writing</span>
+                  <div class="score-bar-track"><div class="score-bar-fill green" style="width:87%"></div></div>
+                  <span class="score-bar-num">690</span>
+                </div>
+                <div class="score-bar-row">
+                  <span class="score-bar-label">Math</span>
+                  <div class="score-bar-track"><div class="score-bar-fill" style="width:78%"></div></div>
+                  <span class="score-bar-num">620</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Score Report 2 -->
+            <div class="score-report-card" role="article" aria-label="Student score report 2">
+              <div class="report-header">
+                <span class="report-student">Student B — Senior, Early Action</span>
+                <span class="report-date">12-Week Program</span>
+              </div>
+              <div class="score-comparison">
+                <div class="score-box before">
+                  <p class="score-label">Before</p>
+                  <p class="score-value" aria-label="Before score: 1240">1240</p>
+                </div>
+                <div class="score-arrow">
+                  <div class="arrow-line" aria-hidden="true"></div>
+                  <div class="improvement-badge" aria-label="Improvement: plus 160 points">+160 pts</div>
+                </div>
+                <div class="score-box after">
+                  <p class="score-label">After</p>
+                  <p class="score-value" aria-label="After score: 1400">1400</p>
+                </div>
+              </div>
+              <div class="score-bar-section" aria-label="Section breakdown">
+                <div class="score-bar-row">
+                  <span class="score-bar-label">Reading &amp; Writing</span>
+                  <div class="score-bar-track"><div class="score-bar-fill green" style="width:90%"></div></div>
+                  <span class="score-bar-num">720</span>
+                </div>
+                <div class="score-bar-row">
+                  <span class="score-bar-label">Math</span>
+                  <div class="score-bar-track"><div class="score-bar-fill" style="width:85%"></div></div>
+                  <span class="score-bar-num">680</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Score Report 3 — smaller highlight -->
+            <div class="score-report-card" role="article" aria-label="Student score report 3" style="background: rgba(37,99,235,.1); border-color: rgba(37,99,235,.25);">
+              <div class="report-header">
+                <span class="report-student">Student C — Sophomore, First Attempt</span>
+                <span class="report-date">6-Week Intensive</span>
+              </div>
+              <div class="score-comparison">
+                <div class="score-box before">
+                  <p class="score-label">Diagnostic</p>
+                  <p class="score-value" aria-label="Diagnostic score: 920">920</p>
+                </div>
+                <div class="score-arrow">
+                  <div class="arrow-line" aria-hidden="true"></div>
+                  <div class="improvement-badge" aria-label="Improvement: plus 180 points">+180 pts</div>
+                </div>
+                <div class="score-box after">
+                  <p class="score-label">Official</p>
+                  <p class="score-value" aria-label="Official score: 1100">1100</p>
+                </div>
+              </div>
+            </div>
+
+          </div><!-- end .score-report-stack -->
+
+        </div><!-- end .results-right -->
+
+      </div><!-- end .results-inner -->
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       TESTIMONIALS SECTION
+  ============================================================ -->
+  <section id="testimonials" aria-label="Student and Parent Testimonials">
+    <div class="container">
+
+      <div class="section-header">
+        <div class="section-tag"><span class="dot" aria-hidden="true"></span> Testimonials</div>
+        <h2 class="section-heading">What students &amp; parents <em>are saying.</em></h2>
+        <p class="section-sub">Don't take our word for it — here's what real families have experienced with ReadySet1600.</p>
+      </div>
+
+      <div class="testimonials-grid">
+
+        <!-- Featured testimonial (wide) -->
+        <div class="testimonial-card featured" role="article" aria-label="Featured testimonial">
+          <div class="testimonial-header">
+            <div class="testimonial-score-badge" aria-label="Score improvement: 1190 to 1420">
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                <path d="M2 9L6 3l4 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              1190 → 1420
+            </div>
+            <div class="testimonial-stars" aria-label="5 star rating">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+          </div>
+          <p class="testimonial-quote">
+            "My son came in skeptical — he'd tried two other programs and plateaued at 1190. Within four sessions, his tutor identified exactly why he was losing points on the Math module and introduced a completely different approach to the Reading passages. He walked out of test day with a 1420. We honestly couldn't believe the difference."
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar" aria-hidden="true">MK</div>
+            <div>
+              <p class="author-name">Margaret K.</p>
+              <p class="author-detail">Parent of a rising senior, New Jersey</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card" role="article" aria-label="Testimonial from student">
+          <div class="testimonial-header">
+            <div class="testimonial-score-badge">
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                <path d="M2 9L6 3l4 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              +150 pts
+            </div>
+            <div class="testimonial-stars" aria-label="5 star rating">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+          </div>
+          <p class="testimonial-quote">
+            "I used to freeze up on math timed sections. After learning the pacing strategies here, I actually finished early and had time to check my work. Game changer."
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar" aria-hidden="true">JS</div>
+            <div>
+              <p class="author-name">Jordan S.</p>
+              <p class="author-detail">Student, Class of 2025</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card" role="article" aria-label="Testimonial from parent">
+          <div class="testimonial-header">
+            <div class="testimonial-score-badge">
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                <path d="M2 9L6 3l4 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              1340 → 1510
+            </div>
+            <div class="testimonial-stars" aria-label="5 star rating">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+          </div>
+          <p class="testimonial-quote">
+            "The structure and accountability made all the difference. My daughter actually looked forward to her sessions, which I genuinely didn't expect. The progress was steady and visible every single week."
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar" aria-hidden="true">RP</div>
+            <div>
+              <p class="author-name">Rachel P.</p>
+              <p class="author-detail">Parent, Connecticut</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 4 -->
+        <div class="testimonial-card" role="article" aria-label="Testimonial from student">
+          <div class="testimonial-header">
+            <div class="testimonial-score-badge">
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                <path d="M2 9L6 3l4 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              +200 pts
+            </div>
+            <div class="testimonial-stars" aria-label="5 star rating">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+          </div>
+          <p class="testimonial-quote">
+            "I'd been scoring around 1100 for months. The diagnostic showed I was losing half my points on just two question types. We fixed those and my score jumped almost immediately."
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar" aria-hidden="true">AL</div>
+            <div>
+              <p class="author-name">Alex L.</p>
+              <p class="author-detail">Student, Class of 2026</p>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- end .testimonials-grid -->
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       PRICING SECTION
+  ============================================================ -->
+  <section id="pricing" aria-label="Pricing packages">
+    <div class="container">
+
+      <div class="section-header">
+        <div class="section-tag"><span class="dot" aria-hidden="true"></span> Pricing</div>
+        <h2 class="section-heading">Transparent pricing.<br><em>Real investment. Real returns.</em></h2>
+        <p class="section-sub">All packages include a free 30-minute consultation before you commit to anything. No pressure, no obligation.</p>
+      </div>
+
+      <div class="pricing-grid">
+
+        <!-- Package 1: Starter -->
+        <div class="pricing-card" role="article" aria-label="Starter package">
+          <div class="pricing-header">
+            <p class="pricing-tier">Package 01</p>
+            <h3 class="pricing-name">Starter</h3>
+            <p class="pricing-desc">Great for students who want a focused boost before their next test date.</p>
+          </div>
+          <div class="pricing-price">
+            <span class="price-currency" aria-hidden="true">$</span>
+            <!-- ✏️ EDIT PRICE BELOW -->
+            <span class="price-amount" aria-label="Price: $TBD">TBD</span>
+            <span class="price-period">/session</span>
+          </div>
+          <ul class="pricing-features" aria-label="Package features">
+            <li>
+              <span class="feat-icon" aria-hidden="true">
+                <svg viewBox="0 0 10 8" fill="none"><path d="M1 4l3 3 5-6" stroke="#10B981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              4 × 60-min 1-on-1 sessions
+            </li>
+            <li>
+              <span class="feat-icon" aria-hidden="true">
+                <svg viewBox="0 0 10 8" fill="none"><path d="M1 4l3 3 5-6" stroke="#10B981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              Initial diagnostic assessment
+            </li>
+            <li>
+              <span class="feat-icon" aria-hidden="true">
+                <svg viewBox="0 0 10 8" fill="none"><path d="M1 4l3 3 5-6" stroke="#10B981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              Personalized session recap notes
+            </li>
+            <li>
+              <span class="feat-icon" aria-hidden="true">
+                <svg viewBox="0 0 10 8" fill="none"><path d="M1 4l3 3 5-6" stroke="#10B981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              Practice resource recommendations
+            </li>
+            <li>
+              <span class="feat-icon" aria-hidden="true">
+                <svg viewBox="0 0 10 8" fill="none"><path d="M1 4l3 3 5-6" stroke="#10B981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              Free 30-min intro consultation
+            </li>
+          </ul>
+          <div class="pricing-cta">
+            <a href="#contact" class="btn btn-secondary">Get Started</a>
+          </div>
+        </div>
+
+        <!-- Package 2: Core (Popular) -->
+        <div class="pricing-card popular" role="article" aria-label="Core package - Most popular">
+          <div class="popular-badge" aria-label="Most popular option">⭐ Most Popular</div>
+          <div class="pricing-header">
+            <p class="pricing-tier">Package 02</p>
+            <h3 class="pricing-name">Core Program</h3>
+            <p class="pricing-desc">The complete package for meaningful, measurable score improvement.</p>
+          </div>
+          <div class="pricing-price">
+            <span class="price-currency" aria-hidden="true">$</span>
+            <!-- ✏️ EDIT PRICE BELOW -->
+            <span class="price-amount" aria-label="Price: $TBD">TBD</span>
+            <span class="price-period">/month</span>
+          </div>
+          <ul class="pricing-features" aria-label="Package features">
+            <li>
+              <span class="feat-icon" aria-hidden="true">
+                <svg viewBox="0 0 10 8" fill="none"><path d="M1 4l3 3 5-6" stroke="#10B981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              8 × 60-min 1-on-1 sessions/month
+            </li>
+            <li>
+              <span class="feat-icon" aria-hidden="true">
+                <svg viewBox="0 0 10 8" fill="none"><path d="M1 4l3 3 5-6" stroke="#10B981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              Full diagnostic + score report
+            </li>
+            <li>
+              <span class="feat-icon" aria-hidden="true">
+                <svg viewBox="0 0 10 8" fill="none"><path d="M1 4l3 3 5-6" stroke="#10B981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              Custom week-by-week study plan
+            </li>
+            <li>
+              <span class="feat-icon" aria-hidden="true">
+                <svg viewBox="0 0 10 8" fill="none"><path d="M1 4l3 3 5-6" stroke="#10B981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              1 full practice test per month + review
+            </li>
+            <li>
+              <span class="feat-icon" aria-hidden="true">
+                <svg viewBox="0 0 10 8" fill="none"><path d="M1 4l3 3 5-6" stroke="#10B981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              Weekly progress check-ins
+            </li>
+            <li>
+              <span class="feat-icon" aria-hidden="true">
+                <svg viewBox="0 0 10 8" fill="none"><path d="M1 4l3 3 5-6" stroke="#10B981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              Parent progress reports
+            </li>
+            <li>
+              <span class="feat-icon" aria-hidden="true">
+                <svg viewBox="0 0 10 8" fill="none"><path d="M1 4l3 3 5-6" stroke="#10B981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              Free 30-min intro consultation
+            </li>
+          </ul>
+          <div class="pricing-cta">
+            <a href="#contact" class="btn btn-primary">Book Consultation</a>
+          </div>
+        </div>
+
+        <!-- Package 3: Intensive -->
+        <div class="pricing-card" role="article" aria-label="Intensive package">
+          <div class="pricing-header">
+            <p class="pricing-tier">Package 03</p>
+            <h3 class="pricing-name">Intensive</h3>
+            <p class="pricing-desc">For students targeting top scores or with a close test date. High-frequency, high-impact.</p>
+          </div>
+          <div class="pricing-price">
+            <span class="price-currency" aria-hidden="true">$</span>
+            <!-- ✏️ EDIT PRICE BELOW -->
+            <span class="price-amount" aria-label="Price: $TBD">TBD</span>
+            <span class="price-period">/month</span>
+          </div>
+          <ul class="pricing-features" aria-label="Package features">
+            <li>
+              <span class="feat-icon" aria-hidden="true">
+                <svg viewBox="0 0 10 8" fill="none"><path d="M1 4l3 3 5-6" stroke="#10B981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              12 × 75-min 1-on-1 sessions/month
+            </li>
+            <li>
+              <span class="feat-icon" aria-hidden="true">
+                <svg viewBox="0 0 10 8" fill="none"><path d="M1 4l3 3 5-6" stroke="#10B981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              Full diagnostic + deep-dive report
+            </li>
+            <li>
+              <span class="feat-icon" aria-hidden="true">
+                <svg viewBox="0 0 10 8" fill="none"><path d="M1 4l3 3 5-6" stroke="#10B981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              2 full practice tests/month + full review
+            </li>
+            <li>
+              <span class="feat-icon" aria-hidden="true">
+                <svg viewBox="0 0 10 8" fill="none"><path d="M1 4l3 3 5-6" stroke="#10B981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              Priority scheduling (evenings + weekends)
+            </li>
+            <li>
+              <span class="feat-icon" aria-hidden="true">
+                <svg viewBox="0 0 10 8" fill="none"><path d="M1 4l3 3 5-6" stroke="#10B981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              Bi-weekly parent progress calls
+            </li>
+            <li>
+              <span class="feat-icon" aria-hidden="true">
+                <svg viewBox="0 0 10 8" fill="none"><path d="M1 4l3 3 5-6" stroke="#10B981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              Targeted homework between sessions
+            </li>
+            <li>
+              <span class="feat-icon" aria-hidden="true">
+                <svg viewBox="0 0 10 8" fill="none"><path d="M1 4l3 3 5-6" stroke="#10B981" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              Free 30-min intro consultation
+            </li>
+          </ul>
+          <div class="pricing-cta">
+            <a href="#contact" class="btn btn-secondary">Get Started</a>
+          </div>
+        </div>
+
+      </div><!-- end .pricing-grid -->
+
+      <p class="pricing-note">
+        Not sure which package is right? <a href="#contact">Start with a free consultation</a> and we'll recommend the best fit. Custom packages also available — just ask.
+      </p>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       FAQ SECTION
+  ============================================================ -->
+  <section id="faq" aria-label="Frequently Asked Questions">
+    <div class="container">
+
+      <div class="section-header">
+        <div class="section-tag"><span class="dot" aria-hidden="true"></span> FAQ</div>
+        <h2 class="section-heading">You've got questions.<br><em>We've got answers.</em></h2>
+        <p class="section-sub">Everything students and parents want to know before getting started — answered honestly.</p>
+      </div>
+
+      <div class="faq-grid" id="faq-grid">
+
+        <!-- FAQ Items — JS handles open/close -->
+
+        <div class="faq-item" data-faq>
+          <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+            <span class="faq-q-text">How much can my child realistically expect their score to improve?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 10 10" fill="none"><path d="M2 5h6M5 2v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Results vary by student, starting score, time commitment, and how close the test date is — but our students improve by an average of 100+ points. Students who start lower (below 1100) often see the largest gains because there's more low-hanging fruit to capture. The most important factor is consistency: students who complete regular sessions and do the work between them see the best results.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item" data-faq>
+          <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+            <span class="faq-q-text">Do you work with the new Digital SAT?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 10 10" fill="none"><path d="M2 5h6M5 2v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Yes — 100%. All of our prep is built specifically for the Digital SAT, which launched in 2024. This includes the adaptive module structure, Bluebook app practice, Desmos calculator strategy, and the updated question formats. If a student took the old paper SAT and is now preparing for the Digital version, we can bridge that gap quickly.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item" data-faq>
+          <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+            <span class="faq-q-text">How are sessions conducted — in person or online?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 10 10" fill="none"><path d="M2 5h6M5 2v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              We offer both options. Online sessions are conducted via Zoom with a shared whiteboard and screen annotation tools, which work exceptionally well for the Digital SAT. In-person sessions are available depending on location — reach out to discuss availability. Many families prefer online for its flexibility without any sacrifice in quality.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item" data-faq>
+          <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+            <span class="faq-q-text">When should my child start tutoring before their test date?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 10 10" fill="none"><path d="M2 5h6M5 2v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Ideally, 8–16 weeks before the test date gives us the best window to diagnose, plan, and drill effectively. That said, we've seen strong improvements even in 4-week intensive programs. Don't let a tight timeline stop you — reach out and we'll build the most efficient plan possible given your timeline.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item" data-faq>
+          <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+            <span class="faq-q-text">Who is ReadySet1600 best suited for?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 10 10" fill="none"><path d="M2 5h6M5 2v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              We work with students at all score levels — from those just starting out at 800–1000 who want to build a solid foundation, to strong students in the 1300s chasing 1500+. What all successful students have in common: they're willing to put in the work between sessions. Tutoring amplifies effort — it doesn't replace it.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item" data-faq>
+          <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+            <span class="faq-q-text">Do you offer practice tests?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 10 10" fill="none"><path d="M2 5h6M5 2v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Yes. We use official College Board Digital SAT practice tests administered through the Bluebook app — the same interface students use on test day. After each practice test, we hold a detailed review session to analyze errors, identify patterns, and adjust the study plan accordingly. Taking a test without reviewing it deeply is wasted effort.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item" data-faq>
+          <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+            <span class="faq-q-text">How do you track progress between sessions?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 10 10" fill="none"><path d="M2 5h6M5 2v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              After each session, students receive a brief recap note with what was covered, what to work on before the next session, and any resources assigned. Parents receive bi-weekly progress summaries on Core and Intensive plans. We track score progress across practice tests and compare against the baseline diagnostic to measure real improvement.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item" data-faq>
+          <div class="faq-question" role="button" tabindex="0" aria-expanded="false">
+            <span class="faq-q-text">What if we need to reschedule a session?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 10 10" fill="none"><path d="M2 5h6M5 2v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Life happens — we get it. We ask for 24 hours notice to reschedule. Sessions cancelled with less than 24 hours notice may be forfeited, but we handle each situation individually and try to be flexible. We want prep to be as stress-free as possible for both students and families.
+            </div>
+          </div>
+        </div>
+
+      </div><!-- end .faq-grid -->
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       CONTACT SECTION
+  ============================================================ -->
+  <section id="contact" aria-label="Contact and Book a Consultation">
+    <div class="container">
+
+      <div class="section-header">
+        <div class="section-tag"><span class="dot" aria-hidden="true"></span> Get In Touch</div>
+        <h2 class="section-heading">Ready to <em>start scoring?</em></h2>
+        <p class="section-sub">Fill out the form and we'll reach out within 24 hours to schedule your free consultation.</p>
+      </div>
+
+      <div class="contact-inner">
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+          <h2>Let's build your <em>score plan.</em></h2>
+          <p>
+            The first step is a free 30-minute consultation — no pressure, no obligation. We'll learn about the student's goals, timeline, and current score, then walk you through a clear path forward.
+          </p>
+
+          <div class="contact-methods" aria-label="Contact information">
+
+            <div class="contact-method">
+              <div class="contact-method-icon" aria-hidden="true">✉️</div>
+              <div>
+                <p class="contact-method-label">Email</p>
+                <!-- ✏️ EDIT EMAIL BELOW -->
+                <p class="contact-method-value"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="4c262d352829222725217f7c7c7c0c2b212d2520622f2321">[email&#160;protected]</a></p>
+              </div>
+            </div>
+
+            <div class="contact-method">
+              <div class="contact-method-icon" aria-hidden="true">📞</div>
+              <div>
+                <p class="contact-method-label">Phone / Text</p>
+                <!-- ✏️ EDIT PHONE BELOW -->
+                <p class="contact-method-value">[Phone number here]</p>
+              </div>
+            </div>
+
+            <div class="contact-method">
+              <div class="contact-method-icon" aria-hidden="true">📍</div>
+              <div>
+                <p class="contact-method-label">Service Area</p>
+                <!-- ✏️ EDIT LOCATION BELOW -->
+                <p class="contact-method-value">[Service area / Location here] + Online Nationwide</p>
+              </div>
+            </div>
+
+            <div class="contact-method">
+              <div class="contact-method-icon" aria-hidden="true">🕐</div>
+              <div>
+                <p class="contact-method-label">Response Time</p>
+                <p class="contact-method-value">Within 24 hours, typically faster</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrap">
+
+          <!-- Form fields (shown by default) -->
+          <div id="contact-form-container">
+            <h3 class="form-title">Book a Free Consultation</h3>
+            <p class="form-subtitle">Tell us a bit about the student and we'll take it from there.</p>
+
+            <!--
+              ============================================================
+              WEB3FORMS SETUP (free, no account needed, no redirects):
+              1. Go to https://web3forms.com
+              2. Enter jaydenkim3000@gmail.com — they will email you an access key
+              3. Replace YOUR_ACCESS_KEY below with the key they send you
+              ============================================================
+            -->
+            <form id="contact-form" novalidate aria-label="Contact form">
+              <!-- ✏️ PASTE YOUR WEB3FORMS ACCESS KEY BELOW -->
+              <input type="hidden" name="access_key" value="17252e68-50c9-427d-8ec0-97e9611f7b9d" />
+              <input type="hidden" name="subject" value="New ReadySet1600 Consultation Request" />
+              <input type="hidden" name="from_name" value="ReadySet1600 Website" />
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="form-name">Student / Parent Name *</label>
+                  <input type="text" id="form-name" name="name" placeholder="Full name" autocomplete="name" required />
+                  <span class="form-error-msg" id="err-name">Please enter your name.</span>
+                </div>
+                <div class="form-group">
+                  <label for="form-email">Email Address *</label>
+                  <input type="email" id="form-email" name="email" placeholder="your@email.com" autocomplete="email" required />
+                  <span class="form-error-msg" id="err-email">Please enter a valid email.</span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="form-phone">Phone Number</label>
+                  <input type="tel" id="form-phone" name="phone" placeholder="(555) 000-0000" autocomplete="tel" />
+                </div>
+                <div class="form-group">
+                  <label for="form-grade">Student Grade *</label>
+                  <select id="form-grade" name="grade" required>
+                    <option value="" disabled selected>Select grade</option>
+                    <option value="9th">9th Grade (Freshman)</option>
+                    <option value="10th">10th Grade (Sophomore)</option>
+                    <option value="11th">11th Grade (Junior)</option>
+                    <option value="12th">12th Grade (Senior)</option>
+                    <option value="other">Other / Post-secondary</option>
+                  </select>
+                  <span class="form-error-msg" id="err-grade">Please select a grade.</span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="form-current-score">Current SAT Score</label>
+                  <input type="text" id="form-current-score" name="current_score" placeholder="e.g. 1150 (or No score yet)" />
+                </div>
+                <div class="form-group">
+                  <label for="form-target-score">Target SAT Score</label>
+                  <input type="text" id="form-target-score" name="target_score" placeholder="e.g. 1400" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="form-message">Anything else we should know?</label>
+                <textarea id="form-message" name="message" placeholder="Test date, specific goals, scheduling preferences, etc." rows="4"></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg form-submit-btn" id="form-submit-btn">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M2 8h12M10 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Send My Consultation Request
+              </button>
+
+            </form>
+          </div>
+
+          <!-- Success state (shown after submit) -->
+          <div class="form-success" id="form-success" role="alert" aria-live="polite">
+            <div class="success-icon" aria-hidden="true">✅</div>
+            <h3>Request Received!</h3>
+            <p>We'll reach out to <strong id="success-email"></strong> within 24 hours to schedule your free consultation.<br>Check your spam folder just in case.</p>
+          </div>
+
+        </div><!-- end .contact-form-wrap -->
+
+      </div><!-- end .contact-inner -->
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer id="footer" aria-label="Site footer">
+    <div class="container">
+
+      <!-- CTA Banner above footer links -->
+      <div class="footer-cta-banner" role="complementary" aria-label="Final call to action">
+        <div class="footer-cta-text">
+          <h2>Your 1600 is waiting.<br>Let's go get it.</h2>
+          <p>Start with a free, no-pressure consultation. We'll do the rest.</p>
+        </div>
+        <div class="footer-cta-btns">
+          <a href="#contact" class="btn btn-white btn-lg">Book Free Consult</a>
+          <a href="#services" class="btn btn-ghost btn-lg">Explore Services</a>
+        </div>
+      </div>
+
+      <!-- Footer columns -->
+      <div class="footer-grid">
+
+        <!-- Brand column -->
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo" style="margin-bottom:14px; display:inline-flex;" aria-label="ReadySet1600 Home">
+            <div class="logo-badge" aria-hidden="true">RS</div>
+            <span class="logo-text" style="margin-left:10px">ReadySet<span>1600</span></span>
+          </a>
+          <p>Personalized SAT tutoring designed to get students from where they are to where they want to be. Digital SAT specialists.</p>
+          <div class="footer-social" aria-label="Social media links (placeholders)">
+            <div class="social-btn" title="Instagram (link placeholder)" role="img" aria-label="Instagram">📷</div>
+            <div class="social-btn" title="Twitter/X (link placeholder)" role="img" aria-label="Twitter">𝕏</div>
+            <div class="social-btn" title="LinkedIn (link placeholder)" role="img" aria-label="LinkedIn">in</div>
+          </div>
+        </div>
+
+        <!-- Services column -->
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">1-on-1 Tutoring</a></li>
+            <li><a href="#services">Small Group Tutoring</a></li>
+            <li><a href="#services">Diagnostic Testing</a></li>
+            <li><a href="#services">Study Plans</a></li>
+            <li><a href="#services">Digital SAT Strategy</a></li>
+            <li><a href="#services">Practice Test Review</a></li>
+          </ul>
+        </div>
+
+        <!-- Company column -->
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#results">Results</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact column -->
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <!-- ✏️ EDIT CONTACT INFO BELOW -->
+            <li><a href="/cdn-cgi/l/email-protection#d9b3b8a0bdbcb7b2b0b4eae9e9e999beb4b8b0b5f7bab6b4"><span class="__cf_email__" data-cfemail="8de7ecf4e9e8e3e6e4e0bebdbdbdcdeae0ece4e1a3eee2e0">[email&#160;protected]</span></a></li>
+            <li><a href="tel:+1XXXXXXXXXX">[Phone number here]</a></li>
+            <li><a href="#contact">Free Consultation</a></li>
+            <li><a href="#contact">Book a Session</a></li>
+          </ul>
+        </div>
+
+      </div><!-- end .footer-grid -->
+
+      <!-- Footer bottom bar -->
+      <div class="footer-bottom">
+        <p>© <span id="footer-year"></span> ReadySet1600. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- ============================================================
+       JAVASCRIPT
+  ============================================================ -->
+  <script data-cfasync="false">
+
+    // ---- Scroll Progress Bar ----
+    const progressBar = document.getElementById('scroll-progress');
+    function updateScrollProgress() {
+      const scrollTop = document.documentElement.scrollTop || document.body.scrollTop;
+      const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const progress = scrollHeight > 0 ? (scrollTop / scrollHeight) * 100 : 0;
+      progressBar.style.width = progress + '%';
+    }
+    window.addEventListener('scroll', updateScrollProgress, { passive: true });
+
+    // ---- Navbar scroll class ----
+    const navbar = document.getElementById('navbar');
+    function updateNavbar() {
+      navbar.classList.toggle('scrolled', window.scrollY > 40);
+    }
+    window.addEventListener('scroll', updateNavbar, { passive: true });
+
+    // ---- Mobile Hamburger Menu ----
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    hamburger.addEventListener('click', function () {
+      const isOpen = mobileMenu.classList.toggle('open');
+      hamburger.classList.toggle('open', isOpen);
+      hamburger.setAttribute('aria-expanded', String(isOpen));
+    });
+
+    // Close mobile menu when a link is clicked
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.remove('open');
+        hamburger.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // ---- Hero Timer Countdown (decorative — counts from 32:00) ----
+    let heroSeconds = 32 * 60;
+    const timerEl = document.getElementById('hero-timer');
+    const heroTimerInterval = setInterval(() => {
+      if (heroSeconds <= 0) { clearInterval(heroTimerInterval); return; }
+      heroSeconds--;
+      const m = Math.floor(heroSeconds / 60);
+      const s = heroSeconds % 60;
+      timerEl.textContent = `${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+    }, 1000);
+
+    // ---- Hero Interactive Question ----
+    // Using event delegation on the parent so nothing can block individual choice clicks
+    var choicesContainer = document.getElementById('hero-choices');
+    var submitBtn = document.getElementById('submit-btn');
+    var answerResultCorrect = document.getElementById('answer-result-correct');
+    var answerResultIncorrect = document.getElementById('answer-result-incorrect');
+    var progressFill = document.getElementById('panel-progress');
+    var selectedChoice = null;
+    var answered = false;
+
+    choicesContainer.addEventListener('click', function(e) {
+      if (answered) return;
+      // Walk up from the click target to find the .choice element
+      var target = e.target;
+      while (target && target !== choicesContainer) {
+        if (target.classList.contains('choice')) {
+          // Deselect all
+          var allChoices = choicesContainer.querySelectorAll('.choice');
+          for (var i = 0; i < allChoices.length; i++) {
+            allChoices[i].classList.remove('selected');
+            allChoices[i].setAttribute('aria-checked', 'false');
+          }
+          // Select clicked
+          target.classList.add('selected');
+          target.setAttribute('aria-checked', 'true');
+          selectedChoice = target;
+          submitBtn.disabled = false;
+          submitBtn.setAttribute('aria-disabled', 'false');
+          break;
+        }
+        target = target.parentElement;
+      }
+    });
+
+    submitBtn.addEventListener('click', function () {
+      if (!selectedChoice || answered) return;
+      answered = true;
+
+      var isCorrect = selectedChoice.dataset.correct === 'true';
+
+      // Lock all choices and highlight correct / wrong
+      var allChoices = choicesContainer.querySelectorAll('.choice');
+      for (var i = 0; i < allChoices.length; i++) {
+        var c = allChoices[i];
+        if (c.dataset.correct === 'true') {
+          c.classList.add('correct');
+        } else if (c === selectedChoice && !isCorrect) {
+          c.classList.add('incorrect');
+        } else {
+          c.style.opacity = '0.4';
+        }
+        c.style.pointerEvents = 'none';
+        c.setAttribute('tabindex', '-1');
+      }
+
+      // Show the right result panel
+      if (isCorrect) {
+        answerResultCorrect.classList.add('show');
+      } else {
+        answerResultIncorrect.classList.add('show');
+      }
+
+      // Update progress bar
+      progressFill.style.width = '100%';
+
+      // Update button
+      submitBtn.disabled = true;
+      submitBtn.setAttribute('aria-disabled', 'true');
+      submitBtn.textContent = isCorrect ? '✓ Correct!' : '✗ Incorrect';
+      submitBtn.style.background = isCorrect ? 'var(--green)' : '#EF4444';
+    });
+
+    // ---- FAQ Accordion ----
+    const faqItems = document.querySelectorAll('[data-faq]');
+
+    faqItems.forEach(item => {
+      const question = item.querySelector('.faq-question');
+      const answer = item.querySelector('.faq-answer');
+
+      function toggleFaq() {
+        const isOpen = item.classList.contains('open');
+
+        // Close all
+        faqItems.forEach(other => {
+          other.classList.remove('open');
+          other.querySelector('.faq-answer').style.maxHeight = null;
+          other.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+        });
+
+        // Open clicked (if it was closed)
+        if (!isOpen) {
+          item.classList.add('open');
+          answer.style.maxHeight = answer.scrollHeight + 'px';
+          question.setAttribute('aria-expanded', 'true');
+        }
+      }
+
+      question.addEventListener('click', toggleFaq);
+      question.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          toggleFaq();
+        }
+      });
+    });
+
+    // ---- Contact Form: AJAX submission via Web3Forms (no redirect) ----
+    const contactForm = document.getElementById('contact-form');
+    const formContainer = document.getElementById('contact-form-container');
+    const formSuccess = document.getElementById('form-success');
+    const successEmail = document.getElementById('success-email');
+    const formSubmitBtn = document.getElementById('form-submit-btn');
+
+    contactForm.addEventListener('submit', function (e) {
+      e.preventDefault(); // always prevent default — we handle everything with fetch
+
+      let valid = true;
+
+      // Clear previous errors
+      document.querySelectorAll('.form-error-msg').forEach(el => el.classList.remove('visible'));
+      document.querySelectorAll('.form-group input, .form-group select, .form-group textarea').forEach(el => el.classList.remove('error'));
+
+      // Validate name
+      const nameField = document.getElementById('form-name');
+      if (!nameField.value.trim()) {
+        document.getElementById('err-name').classList.add('visible');
+        nameField.classList.add('error');
+        valid = false;
+      }
+
+      // Validate email
+      const emailField = document.getElementById('form-email');
+      const emailVal = emailField.value.trim();
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!emailVal || !emailRegex.test(emailVal)) {
+        document.getElementById('err-email').classList.add('visible');
+        emailField.classList.add('error');
+        valid = false;
+      }
+
+      // Validate grade
+      const gradeField = document.getElementById('form-grade');
+      if (!gradeField.value) {
+        document.getElementById('err-grade').classList.add('visible');
+        gradeField.classList.add('error');
+        valid = false;
+      }
+
+      if (!valid) return;
+
+      // Loading state
+      formSubmitBtn.disabled = true;
+      formSubmitBtn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="animation:spin .8s linear infinite" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="3" opacity=".25"/><path d="M12 2a10 10 0 0 1 10 10" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg> Sending...';
+
+      const formData = new FormData(contactForm);
+
+      fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        body: formData
+      })
+      .then(res => res.json())
+      .then(data => {
+        if (data.success) {
+          // Show success panel
+          successEmail.textContent = emailVal;
+          formContainer.style.display = 'none';
+          formSuccess.classList.add('show');
+        } else {
+          // Show inline error
+          showFormError(data.message || 'Something went wrong. Please try again.');
+          resetSubmitBtn();
+        }
+      })
+      .catch(() => {
+        showFormError('Network error — please check your connection and try again, or email us directly.');
+        resetSubmitBtn();
+      });
+    });
+
+    function resetSubmitBtn() {
+      formSubmitBtn.disabled = false;
+      formSubmitBtn.innerHTML = '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M10 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Send My Consultation Request';
+    }
+
+    function showFormError(msg) {
+      let errEl = document.getElementById('form-global-error');
+      if (!errEl) {
+        errEl = document.createElement('p');
+        errEl.id = 'form-global-error';
+        errEl.style.cssText = 'color:#EF4444;font-size:13px;margin-top:10px;text-align:center;';
+        formSubmitBtn.insertAdjacentElement('afterend', errEl);
+      }
+      errEl.textContent = msg;
+    }
+
+    // ---- Footer year ----
+    document.getElementById('footer-year').textContent = new Date().getFullYear();
+
+    // ---- Subtle entrance animations on scroll ----
+    if ('IntersectionObserver' in window) {
+      const animateEls = document.querySelectorAll('.service-card, .testimonial-card, .pricing-card, .score-report-card, .benefit-item, .stat-card, .faq-item');
+
+      // Set initial state
+      animateEls.forEach(el => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(20px)';
+        el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+      });
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+      animateEls.forEach(function(el) { observer.observe(el); });
+    }
+
+    // ---- Staggered animation delay for grid cards ----
+    document.querySelectorAll('.services-grid .service-card, .testimonials-grid .testimonial-card, .pricing-grid .pricing-card').forEach(function(card, i) {
+      card.style.transitionDelay = ((i % 3) * 80) + 'ms';
+    });
+
+  </script>
+
+</body>
+</html>
